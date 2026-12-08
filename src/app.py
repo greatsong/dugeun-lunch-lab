@@ -87,7 +87,7 @@ def first():
         st.caption("실행 화면")
         st.title(title); st.write(intro)
     st.subheader("내 문장으로 앱 공개하기")
-    st.write("코드 작업대에서는 셋째 줄을 직접 고쳐 실행할 수 있어요. 그 파일을 GitHub에 올리고 Streamlit Community Cloud에서 열면 짝에게 보낼 앱 주소가 생깁니다.")
+    st.write("코드 작업대에서는 셋째 줄을 직접 고쳐 실행할 수 있어요. 그 파일을 index.html과 함께 GitHub에 올리고 GitHub Pages를 켜면 짝에게 보낼 앱 주소가 생깁니다.")
     st.link_button("1차시 예제부터 가입·공개까지", "https://greatsong.github.io/dugeun-lunch-lab/#signup")
     with st.expander("이 화면에서 만든 두 파일 받기"):
         st.write("지금 보이는 제목과 문구를 쓰려면 아래 두 파일을 받으세요. 코드 작업대에서 고친 문구를 쓰려면 작업대의 ‘코드 받기 ↓’를 누르세요.")
